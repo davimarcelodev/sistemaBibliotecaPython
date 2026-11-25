@@ -1,4 +1,4 @@
-from biblioteca import Biblioteca
+from sistema.biblioteca import Biblioteca
 
 
 def main():
