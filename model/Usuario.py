@@ -8,4 +8,4 @@ class Usuario:
     livroEmpretado: bool = False
 
     
-    assert
+   

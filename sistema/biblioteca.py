@@ -1,5 +1,6 @@
 from dataclasses import asdict
 import json
+from model.Usuario import Usuario
 
 class Biblioteca:
 
