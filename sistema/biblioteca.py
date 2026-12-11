@@ -36,17 +36,29 @@ class Biblioteca:
                 self.cadastrarUsuario()
             case 3:
                 self.consultarLivro()
-            case 4: 
+            case 0: 
                 self.sair()
             case _:
                 print("Opção inválida!")
     
     def login(self):
+        usuario_login = False
         login = input("Digite seu login: ")
         senha = input("Digite sua senha: ")
 
-    #if login == 
-        
+        for cadastro in self.usuarios:
+
+            if login == cadastro["login"] and senha == cadastro["senha"]:
+                usuario_login =  True
+                break
+
+        if usuario_login:
+            print("login realizado com sucesso")
+            self.usuario_logado = cadastro
+        else:                 
+            print ("login ou senha incorreto")
+            
+
 
     def cadastrarUsuario(self):
         nome = input("Digite, o nome do Usuario? ")
@@ -96,5 +108,6 @@ class Biblioteca:
 
 if __name__ == "__main__":
     app = Biblioteca()
+    self.usuario_logado = None
     app.mostraMenu()
 
