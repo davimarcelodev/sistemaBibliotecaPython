@@ -7,6 +7,7 @@ class Biblioteca:
     def __init__(self):
         self.usuarios = []
         self.livros = []
+        self.usuario_logado = None
 
         try:
             with open("usuarios.json", "r", encoding="utf-8") as arquivo:
@@ -40,6 +41,19 @@ class Biblioteca:
                 self.sair()
             case _:
                 print("Opção inválida!")
+
+    def menuUsuario(self):
+        print (menuUsuario)
+        menuUsuario = """
+            ==================================
+                    BIBLIOTECA DIGITAL  
+            ==================================
+            
+            1 - Consultar Livros
+            2 - Meus empréstimos
+            3 - Devolver livro
+            0 - Sair da conta
+            """
     
     def login(self):
         usuario_login = False
@@ -55,6 +69,7 @@ class Biblioteca:
         if usuario_login:
             print("login realizado com sucesso")
             self.usuario_logado = cadastro
+            self.menuUsuario()
         else:                 
             print ("login ou senha incorreto")
             
@@ -71,6 +86,7 @@ class Biblioteca:
             if cadastro["login"] == login:
                 login_existente = True  
                 break 
+        
                 
         if  login_existente:
            print ("O login informado ja existi!")
@@ -108,6 +124,5 @@ class Biblioteca:
 
 if __name__ == "__main__":
     app = Biblioteca()
-    self.usuario_logado = None
     app.mostraMenu()
 
