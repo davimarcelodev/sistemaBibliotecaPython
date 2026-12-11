@@ -13,10 +13,6 @@ class Biblioteca:
         except (FileNotFoundError, json.JSONDecodeError):
             self.usuarios = []
 
-
-
-
-
     def mostraMenu(self):
         menuInicial = """
     ==================================
@@ -34,13 +30,13 @@ class Biblioteca:
 
         match opcao:
             case 1: 
-                login()
+                self.login()
             case 2:
-                cadastrarUsuario()
+                self.cadastrarUsuario()
             case 3:
-                consultarLivro()
+                self.consultarLivro()
             case 4: 
-                sair()
+                self.sair()
             case _:
                 print("Opção inválida!")
     
@@ -95,3 +91,9 @@ class Biblioteca:
 
     def sair(self):
         print("Obrigado por usar a Biblioteca Digital!")
+
+
+if __name__ == "__main__":
+    app = Biblioteca()
+    app.mostraMenu()
+
