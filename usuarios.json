@@ -4,5 +4,11 @@
         "login": "davi",
         "senha": "davi123",
         "livroEmpretado": false
+    },
+    {
+        "nome": "pedro",
+        "login": "pedro",
+        "senha": "pedro 123",
+        "livroEmpretado": false
     }
 ]

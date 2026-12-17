@@ -43,7 +43,6 @@ class Biblioteca:
                 print("Opção inválida!")
 
     def menuUsuario(self):
-        print (menuUsuario)
         menuUsuario = """
             ==================================
                     BIBLIOTECA DIGITAL  
@@ -54,6 +53,7 @@ class Biblioteca:
             3 - Devolver livro
             0 - Sair da conta
             """
+        print(menuUsuario)
     
     def login(self):
         usuario_login = False
@@ -99,7 +99,8 @@ class Biblioteca:
             with open("usuarios.json", "w", encoding="utf-8") as arquivo:
                 json.dump(self.usuarios, arquivo, indent=4, ensure_ascii=False)
 
-            print("Usuário cadastrado com sucesso")   
+            print("Usuário cadastrado com sucesso")  
+            self.mostraMenu()
 
 
            
